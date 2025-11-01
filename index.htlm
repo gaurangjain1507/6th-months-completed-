@@ -1,1 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>6th month completed booi 😚💗</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to bottom, #fff6e6, #f9dbbd);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .container {
+      width: 90%;
+      max-width: 700px;
+      max-height: 90vh;       /* fix height */
+      overflow-y: auto;       /* enable scroll */
+      background: #fff8e1;
+      padding: 30px 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      position: relative;
+      text-align: center;
+      animation: fadeIn 2s ease;
+    }
+    .page {
+      display: none;
+    }
+    .page.active {
+      display: block;
+    }
+    h2 {
+      font-size: 24px;
+      color: #4e342e;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 18px;
+      color: #5d4037;
+      margin-bottom: 15px;
+      line-height: 1.6;
+      text-align: left;   /* readable */
+    }
+    .heart {
+      font-size: 40px;
+      color: #e91e63;
+      animation: floatHeart 4s infinite ease-in-out;
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 10px 25px;
+      background: #e91e63;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      font-size: 16px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+    h3 {
+      margin-top: 25px;
+      color: #4e342e;
+    }
 
+    @keyframes floatHeart {
+      0%, 100% { transform: translateY(0);}
+      50% { transform: translateY(-10px);}
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="contentBox">
+    <div class="page active" id="page1">
+      <div class="heart">B(•)(•)I</div>
+      <h2> 
+Happpiieeeeeee 6th month anniversary of relationship
+                      🧿🤞  
+      </h2>
+      <p>Aapke sath yeh poora mahina kisi film ke perfect romantic climax se kam nahi tha 🤭🤭 har ek baar milna, 
+      har ek moment, har ek chhoti si baat jaise dil ke andar bas gyi ho. Mujhe aaj bhi wo din yaad hai jab mai 
+      west bengal se aate hi sath ghr pe thodi der ruka aur bss aapke pass aagya toh mai bss apne aap ko rok nhi 
+      paya kyuki uss moment pe aap mere samne thi mere paas thi👀✨. Ek dum se sab kuch ruk sa gaya tha 
+      duniya ruk gyi ho, par meri duniya toh bas aap thi aur aap mere samne thi😁❤️🐣. Jab hum dono ek hi 
+      bed par the, woh feel, woh cuddle, woh nazdeekiyaan meri too har ek sans mai bass gyi hai aur bol rhi hai “yeh hi hai mera ghar”🏠❤️🤞.
+      Aapke arms mai woh comfort mila jo kisi aur jagah nahi mil sakta, aur jab aap meri chest pe thi mujhe 
+      laga jaise meri saari incomplete cheezein ek dum se complete ho gayi hoo🥺❤️.</p>
+      <p>Aapne mere liye bht saareee sacrifices kiye hai parr aapne iss mahine mein jo sacrifices kiye, jo patience dikhaya,
+      jo pyaar diya woh kisi ke bas ki baat nahi🥺❤️tha. Mujhe pata hai aapne bht si baar apne emotions control kiye, apne comfort 
+      zone se bahar aayi, sirf mere liye aur mujhe yeh kehne mai koi jhijhak nahi ki duniya ki saari ladkiyaan milke bhi
+      aap jaisi nahi ho sakti I love you bachaaaaaa 😚😚🐣. Aapne mujhe sikhaaya ki pyar sirf physical touch nahi hota,
+      yeh wo connection hota hai jo har ek heartbeat mai mehsoos hota hai. Jab hum cuddle karte hain na, woh sirf body ka 
+      touch nahi hota Booi 😚💗 woh ek soul ka connection hota hai, jo keh raha hota hai “hum hain❤️🤞, humesha rahenge❤️🤞,
+      aur yeh bond kabhi nahi tutega❤️🤞.”</p>
+      <p>Mujhe aaj bhi woh moment yaad hai jab hum dono hase the bina kisi reason ke, jaise bachche hi bnn ho aur jab aapne 
+      woh cute si shakal banayi thi meri baatein sunke, mera dil literally pigal gaya tha. Mujhe aapke har expression,
+      har look, har baat pe pyaar aata hai😁😚🐣. Kabhi jab aap chup hoti hain toh mujhe lagta hai jaise kuch bacha hi na ho 
+      meri life. Aur jab aap muskurati hoo toh literally lagta hai jaise universe khud mujhe reward de raha 
+      ho aapke roop mai🥰😁🤭.</p>
+      <p>Aur haan Booi 😚💗 mujhe pata hai kabhi kabhi  Mtlv most of the time hum kafffiii naughty bhi ho jaate hain but 
+      uss moment mai sirf ek hi cheez hoti hai pure affection, ek dusre ke liye wo irresistible feeling jo words mai nahi
+      batayi ja sakti👉👈😁. Jab aap meri aankhon mai dekhti hain na, toh lagta hai sab kuch wahi ruk jaye. Har ek kiss, har ek 
+      soft touch mujhe aur deeply aapke chest se voo pyara wala hug mujhe sach mai dubba deta hai🥴🥴. Mujhe woh sab yaad hai 
+      Bachaaaa 😚😚🐣 har ek baar jab aapne mujhe apne paas khinch liya tha jaise keh rahi ho “aap mere hain,
+      aur sirf mere hi rahenge🤭😁.”</p>
+      <button onclick="nextPage()">Next→</button>
+      </div>
+
+      <div class="page" id="page2">
+      <div class="heart">B🍑🍑I</div>
+      <p>Aap meri life ka sabse precious part ho🧿✨. Mujhe har subah uthkar yeh feel hota hai ki mai lucky hoon ki mujhe aap 
+      jaisi life partner mili ek aisi jodi jiske sath mai har mood, har emotion, har madness share kar sakta hoon😚❤️🐣.
+      Aapke bina yeh duniya adhoori lagti hai. Aur mujhe yeh kehna hai mujhe aapki har aadat pyaari hai, chahe wo thoda 
+      sa gussa ho ya wo possessive hona, wo chidchida pan bhi mujhe cute lagta hai. Kyunki har emotion ke peeche ek 
+      hi cheez chhupi hai voo hai “aapka mere prati pyaar”🐣❤️🐥.</p>
+      <p>Aaj humare relationship ko 6 months complete hue hain, lekin asal mai toh yeh journey abii start hi hui hai, 
+      humari kahani abhi bss start hi hui hai🤭😁. Har mahina, har din, har second mein mai aapke aur kareeb aa raha hoon👉👈🤤.
+      Aap mere liye sirf ek girlfriend nahi ho, aap meri peace ho, meri reality ho, meri adha-aadhe se
+      puri duniya ho meri dharmpatni ho, meri ek maatar aurat ho♀️😁🤤. Mai chahta hoon ye rishta humesha
+      isi warmth, isi madness, isi unconditional pyaar ke sath chalta rahe😁🤭❤️🐣.</p>
+      <p>Laaaddddoooooo aapne mujhe woh insaan banaya jaisa mai khud banna chahta tha aur mai aapse yeh wada karta hoon 
+      ki jitne aapne mere liye sacrifices kiye hai na, mai usse double effort lagakar aapko khush rakhunga and i promise to you🥺🤞. 
+      Aap mere sapne ka hi nahi, meri reality ka bhi sabse pyara hissa ho aur yeh reality mai mera favourite hai😁🤭😘🥰.</p>      
+      <p>Aaj ka din 6 months ke baad ka yeh moment mai sirf itna kehna chahta hoon aap meri har dua ka jawaab ho,
+      aur meri har subah ko aane wala phela khayal ho. Jab mai samne hota hoon aapke aansu kabhi kisi bhi wajah se
+      girte hai too pareshan hojata hun yrr mai please lota mat tro. Mai aapke sath har raat aise cuddles chaahta hoon,
+      jisme hum dono bas ek hi saans le rahe ho❤️🤭.</p>
+      <p>I love you Booi 😚💗 aap meri duniya ho🌍, meri destination ho😌😍, aur meri har khushi ka reason bhi. 
+      meli cutu sa chotu sa pyala sa golu molu gaalon wala beautiful sa bachaaaa 😚😚🐣 bii ho.</p>
+      <h3>[Aapka apna pyara G ❤️]</h3>
+    </div>
+  </div>
+
+  <script>
+    function nextPage() {
+      document.getElementById("page1").classList.remove("active");
+      document.getElementById("page2").classList.add("active");
+      document.getElementById("contentBox").scrollTop = 0; // always scroll to top
+    }
+  </script>
+</body>
+   </html>
